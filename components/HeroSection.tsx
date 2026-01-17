@@ -56,12 +56,12 @@ export default function HeroSection() {
             </button>
 
             {/* Image "Un ptit click" - visible seulement sur desktop */}
-            <div className="hidden lg:block absolute -left-16 top-8 w-32 h-auto">
+            <div className="hidden lg:block absolute -left-16 top-10 w-32 h-auto">
               <Image
                 src="/assets/3_Un_Ptit_Click.png"
                 alt="Un ptit click"
                 width={120}
-                height={60}
+                height={70}
                 className="object-contain"
               />
             </div>
